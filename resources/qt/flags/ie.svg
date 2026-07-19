@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 14">
+  <defs><clipPath id="r"><rect width="20" height="14" rx="2.5"/></clipPath></defs>
+  <g clip-path="url(#r)">
+    <rect width="6.67" height="14" x="0" fill="#169B62"/>
+    <rect width="6.67" height="14" x="6.67" fill="#fff"/>
+    <rect width="6.66" height="14" x="13.34" fill="#FF883E"/>
+  </g>
+</svg>

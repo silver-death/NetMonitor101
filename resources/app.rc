@@ -1,0 +1,18 @@
+#include "resource.h"
+
+// Menu placeholder: File > Exit, Help > About. No custom styling/icons yet.
+IDR_MAINMENU MENU
+BEGIN
+    POPUP "&File"
+    BEGIN
+        MENUITEM "E&xit",  IDM_FILE_EXIT
+    END
+    POPUP "&View"
+    BEGIN
+        MENUITEM "&Refresh Now\tF5",  IDM_VIEW_REFRESH
+    END
+    POPUP "&Help"
+    BEGIN
+        MENUITEM "&About",  IDM_HELP_ABOUT
+    END
+END

@@ -1,0 +1,40 @@
+﻿# Build output
+/build/
+/build-qt/
+/build*/
+/out/
+/bin/
+/x64/
+/x86/
+*.obj
+*.exe
+*.pdb
+*.ilk
+*.exp
+*.lib
+*.log
+
+# Visual Studio
+.vs/
+*.vcxproj*
+*.sln
+*.suo
+*.user
+*.sdf
+*.opensdf
+CMakeSettings.json
+
+# CMake
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+CTestTestfile.cmake
+_deps/
+
+# Runtime generated files
+/data/
+*.ntmconfig.json.bak
+
+# OS
+Thumbs.db
+desktop.ini
