@@ -15,7 +15,7 @@ source code, UI design, branding, or assets.
 
 ![NetMonitor dashboard](docs/screenshot.png)
 
-## Features
+### Features
 
 - **Live connection monitoring** — every TCP/UDP connection on the machine
   (IPv4/IPv6), refreshed on a configurable interval, with the owning process,
